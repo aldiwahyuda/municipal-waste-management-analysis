@@ -1,0 +1,13 @@
+Facility_ID;Facility_Name;Facility_Type;District_ID;Daily_Capacity_KG;Operating_Status;Start_Operation_Date
+F001;Kota Lestari Material Recovery Facility;Recycling;D001;27000;Active;01/03/2019
+F002;Utara Recycling Center;Recycling;D002;19000;Active;15/08/2020
+F003;Selatan Plastic and Paper Recovery;Recycling;D003;19000;Active;01/02/2021
+F004;Barat Material Recovery Facility;Recycling;D005;17000;Active;01/11/2021
+F005;Kota Lestari Compost Center;Composting;D002;40500;Active;01/06/2021
+F006;Timur Composting Station;Composting;D004;23500;Active;10/01/2022
+F007;Selatan Compost Hub;Composting;D003;37000;Active;20/05/2022
+F008;Pesisir Organic Processing Unit;Composting;D006;28500;Active;05/09/2022
+F009;Timur Regional Landfill;Landfill;D004;144000;Active;01/04/2016
+F010;Pusat Kota Transfer and Disposal Station;Landfill;D001;73000;Active;01/07/2018
+F011;Barat Landfill Cell B;Landfill;D005;82000;Active;15/01/2020
+F012;Pesisir Community Recycling Hub;Recycling;D006;5000;Maintenance;01/09/2022

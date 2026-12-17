@@ -1,0 +1,7 @@
+Waste_Category_ID;Waste_Category;Typical_Treatment;Recyclability_Group
+WC01;Organic;Composting;Biodegradable
+WC02;Plastic;Recycling;Recyclable
+WC03;Paper;Recycling;Recyclable
+WC04;Metal;Recycling;Recyclable
+WC05;Glass;Recycling;Recyclable
+WC06;Other;Landfill;Residual

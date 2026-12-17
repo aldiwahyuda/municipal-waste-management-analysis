@@ -1,0 +1,7 @@
+﻿District_ID;District_Name;Population;Area_KM2;Urban_Profile;Income_Profile;Is_Coastal
+D001;Pusat Kota;145000;32,5;Dense urban;Mixed;FALSE
+D002;Utara;105000;45;Residential;Middle;FALSE
+D003;Selatan;98000;51,2;Mixed residential;Middle;FALSE
+D004;Timur;92000;67,4;Peri-urban;Lower-middle;FALSE
+D005;Barat;88000;59,8;Mixed residential;Middle;FALSE
+D006;Pesisir;72000;40,1;Coastal;Lower-middle;TRUE
